@@ -1,0 +1,273 @@
+/* MMT Consultoria - Nvidia Style (Dark Premium) */
+
+:root {
+    --bg-dark: #0f1215;
+    /* Deep Navy/Black */
+    --bg-card: #161b22;
+    --bg-hover: #1f2733;
+    --primary-color: #ffffff;
+    --secondary-color: #94a3b8;
+    /* Slate Grey */
+    --accent-color: #38bdf8;
+    /* Logo Blue */
+    --accent-glow: rgba(56, 189, 248, 0.2);
+    --border-color: #30363d;
+    --font-heading: 'Roboto', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--secondary-color);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Utilities */
+.text-accent {
+    color: var(--accent-color) !important;
+}
+
+.bg-dark-2 {
+    background-color: var(--bg-card) !important;
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: #0a0a0a;
+    color: #888;
+    padding: 10px 0;
+    font-size: 0.8rem;
+    border-bottom: 1px solid var(--border-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.top-bar i {
+    color: var(--accent-color);
+    margin-right: 8px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(15, 18, 21, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 0;
+}
+
+.navbar-brand img {
+    height: 50px;
+    background-color: white;
+    /* Fix for JPG logo */
+    padding: 2px;
+    border-radius: 4px;
+}
+
+.nav-link {
+    color: var(--primary-color) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin-left: 1.5rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+    text-shadow: 0 0 10px var(--accent-glow);
+}
+
+.dropdown-menu {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+}
+
+.dropdown-item {
+    color: var(--secondary-color);
+}
+
+.dropdown-item:hover {
+    background-color: var(--bg-hover);
+    color: var(--accent-color);
+}
+
+/* Buttons */
+.btn-premium {
+    background-color: var(--accent-color);
+    color: #000;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 15px 40px;
+    border-radius: 0;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+    transform: scale(1.05);
+    background-color: #00cc7a;
+    box-shadow: 0 0 20px var(--accent-glow);
+    color: #000;
+}
+
+.btn-outline-light {
+    border-radius: 0;
+    border-width: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(to bottom, transparent, var(--bg-dark)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 200px 0 100px;
+    position: relative;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    line-height: 1;
+}
+
+/* Services (Bento Grid Style) */
+.section-padding {
+    padding: 100px 0;
+}
+
+.service-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 40px;
+    height: 100%;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--accent-color);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.service-card:hover::before {
+    opacity: 1;
+}
+
+.service-card h4 {
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+/* Admin Wall (Certificates) */
+.admin-wall {
+    background-color: var(--bg-card);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cert-card {
+    background-color: var(--bg-dark);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.cert-card:hover {
+    border-color: var(--secondary-color);
+}
+
+.cert-icon {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #050505;
+    border-top: 1px solid var(--border-color);
+    padding: 80px 0 40px;
+}
+
+footer h5 {
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 1.5rem;
+}
+
+footer a {
+    color: var(--secondary-color);
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: var(--white);
+}
+
+/* Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Improve text contrast and readability */
+
+
+.text-secondary,
+.text-muted {
+    color: #b8c2cc !important;
+}
+
+/* Accessibility: reduced motion preference */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
