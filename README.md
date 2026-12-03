@@ -379,23 +379,23 @@ A seguir, algumas capturas de tela demonstrando a interface e a apresentação v
 Below are screenshots showcasing the project's interface and visual presentation.
 
 <p align="center">
-  <img src="screenshots/1.jpg" alt="MMT Consultoria - Screenshot 1" width="90%">
+  <img src="assets/screenshots/1.jpg" alt="MMT Consultoria - Screenshot 1" width="90%">
 </p>
 
 <p align="center">
-  <img src="screenshots/2.jpg" alt="MMT Consultoria - Screenshot 2" width="90%">
+  <img src="assets/screenshots/2.jpg" alt="MMT Consultoria - Screenshot 2" width="90%">
 </p>
 
 <p align="center">
-  <img src="screenshots/3.jpg" alt="MMT Consultoria - Screenshot 3" width="90%">
+  <img src="assets/screenshots/3.jpg" alt="MMT Consultoria - Screenshot 3" width="90%">
 </p>
 
 <p align="center">
-  <img src="screenshots/4.jpg" alt="MMT Consultoria - Screenshot 4" width="90%">
+  <img src="assets/screenshots/4.jpg" alt="MMT Consultoria - Screenshot 4" width="90%">
 </p>
 
 <p align="center">
-  <img src="screenshots/5.jpg" alt="MMT Consultoria - Screenshot 5" width="90%">
+  <img src="assets/screenshots/5.jpg" alt="MMT Consultoria - Screenshot 5" width="90%">
 </p>
 
 ---
